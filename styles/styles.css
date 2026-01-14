@@ -1,0 +1,58 @@
+:root {
+    --front-family: 'figtree', sans-serif;
+    --font-size-base: 15px;
+
+    --pink :#E5989B;
+    --white: hsl(0, 0%, 100%); 
+    --purple-500: #FFFFFF
+;
+}
+
+.titulo {
+    font-family: var(--front-family);
+    font-size: calc(var(--font-size-base) * 1.5);
+    color: var(--purple-500);
+    font-weight: 700;
+    margin: 1rem 1.5rem 0.5rem;
+    background-color: var(--pink);
+    text-align: center;
+    background-position: 40px;
+    border : 2px solid var(--pink);
+    border-radius: 10px;
+
+}
+.texto {
+    font-family: var(--front-family);
+    font-size: var(--font-size-base);
+    color: var(--purple-500);
+    font-weight: 500;
+    margin: 0 1.5rem 1.5rem;
+    text-align: center;
+}
+.teamo {
+    font-family: var(--front-family);
+    font-size: calc(var(--font-size-base) * 1.2);
+    color: var(--pink);
+    font-weight: 600;
+    margin: 0 1.5rem 1.5rem;
+    text-align: center;
+}
+.Allison {
+    font-family: var(--front-family);
+    font-size: calc(var(--font-size-base) * 1.4);
+    color: var(--pink);
+    font-weight: 700;
+    margin: 0 1.5rem 1.5rem;
+    text-align: center;
+}
+.imagen {
+    margin: 10px ;
+    max-width: 60%;   
+}
+.fondo {
+    background-color:#0D1B2A;
+}
+.corazon {
+    margin:130px;
+    max-width: 40%; 
+}
